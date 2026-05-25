@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page2</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <div class="page2" id="page2">
+        <div class="page-transition" id="transition">
+        </div>
+        <div class="container-menu">
+            <div class="contain">
+                <div class="contain-table1">Table 1</div>
+                <div class="contain-checkout" id="checkOut">tap here to checkout</div>
+                <div class="contain-left">
+                    <p>What would you like today?</p>
+                </div>
+                <div class="contain-right"></div>
+                <div class="contain-bottom">
+                    <div class="all">All</div>
+                    <div class="food">Food</div>
+                    <div class="drink">Drinks</div>
+                    <div class="dessert">Dessert</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container-card-top">
+            <div class="card1"></div>
+            <div class="card2"></div>
+            <div class="card3"></div>
+
+            <div class="container-list-top">
+                <div class="list1">
+                    <p>Nasi Goreng <span>Aruna</span></p>
+                    <div class="price1">
+                        22K
+                    </div>
+                </div>
+                <div class="list2">
+                    <p>Mie Goreng <span>Soma</span></p>
+                    <div class="price2">21K</div>
+                </div>
+                <div class="list3">
+                    <P>Nasi Pecel <span>Santha</span></P>
+                    <div class="price3">18K</div>
+                </div>
+            </div>
+        </div>
+        <div class="container-card-mid">
+            <div class="card4"></div>
+            <div class="card5"></div>
+            <div class="card6"></div>
+
+            <div class="container-list-mid">
+                <div class="list4">
+                    <p>Rice Bowl <span>Puma</span></p>
+                    <div class="price4">33K</div>
+                </div>
+                <div class="list5">
+                    <p>Mendoan <span>Bhava</span></p>
+                    <div class="price5">16K</div>
+                </div>
+                <div class="list6">
+                    <p>Fries <span>Tejas</span></p>
+                    <div class="price6">14K</div>
+                </div>
+            </div>
+        </div>
+        <div class="container-card-bottom">
+            <div class="card7"></div>
+            <div class="card8"></div>
+            <div class="card9"></div>
+
+            <div class="container-list-bottom">
+                <div class="list7">
+                    <p>Iced Americano <span>Niskala</span></p>
+                    <div class="price7">16K</div>
+                </div>
+                <div class="list8">
+                    <p>Iced Latte <span>Candra</span></p>
+                    <div class="price8">19K</div>
+                </div>
+                <div class="list9">
+                    <p>Butterscotch <span>Vantara</span></p>
+                    <div class="price9">23K</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/transition.js"></script>
+    <script>
+
+        const checkOut = document.getElementById("checkOut")
+        let cart = localStorage.getItem("cart")
+
+        if(!cart) {
+            checkOut.classList.remove("active")
+        }else {
+            checkOut.classList.add("active")
+        }
+
+    </script>
+</body>
+
+</html>

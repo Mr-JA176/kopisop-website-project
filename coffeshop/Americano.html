@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        *,
+        html {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .container-nav {
+            width: 100%;
+            height: 150px;
+            position: absolute;
+            top: 0;
+            background-color: #2d3b36;
+            border-radius: 0 0 30px 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            animation: fadeIn 2s 0.2s ease forwards;
+        }
+
+        .display-menu {
+            width: 120px;
+            height: 120px;
+            border-radius: 20px;
+            background-image: url("assets/Iced_Americano.jpg");
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            opacity: 0;
+            animation: fadeIn 2s 0.4s ease forwards;
+        }
+
+        .sub-bab {
+            position: absolute;
+            top: 0;
+            font-family: "inter", sans-serif;
+            font-weight: medium;
+            margin-top: 160px;
+            opacity: 0;
+            animation: fadeIn 2s 0.6s ease forwards;
+        }
+
+        .sub-bab span {
+            font-family: "inter", sans-serif;
+            font-weight: medium;
+            font-style: italic;
+        }
+
+        .text-contain {
+            position: absolute;
+            top: 0;
+            font-family: "inter", sans-serif;
+            font-size: 13px;
+            margin-top: 200px;
+            width: 270px;
+            text-align: justify;
+            /* background-color: red; */
+            opacity: 0;
+            animation: fadeIn 2s 0.8s ease forwards;
+        }
+
+        .text-contain .txt {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            font-family: "inter", sans-serif;
+            font-weight: bold;
+            font-size: 13px;
+            text-align: justify;
+        }
+
+        .price {
+            position: absolute;
+            bottom: 0;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 25px;
+            margin-bottom: 160px;
+            opacity: 0;
+            animation: fadeIn 2s 1s ease forwards;
+        }
+
+        .cart {
+            position: absolute;
+            bottom: 0;
+            width: 230px;
+            height: 50px;
+            margin-bottom: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            animation: fadeIn 2s 1.2s ease forwards;
+        }
+
+        .addcart {
+            width: 150px;
+            border-radius: 30px;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            color: #f6f2eb;
+            font-family: "inter", sans-serif;
+            font-weight: medium;
+            font-size: 18px;
+            background-color: #4b4832;
+            transform: translateX(0);
+            transition: 0.6s ease;
+            /* opacity: 0; */
+        }
+
+        .addcart.active {
+            transform: translateX(-100px);
+        }
+
+        .iconmin {
+            position: fixed;
+            margin-left: 100px;
+            width: 50px;
+            height: 50px;
+            border: 3px solid #4b4832;
+            font-family: "inter", sans-serif;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0;
+
+        }
+
+        .iconmin.active {
+            opacity: 1;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        .number {
+            position: fixed;
+            font-family: "inter", sans-serif;
+            margin-right: 50px;
+            margin-left: 60px;
+            font-size: 30px;
+
+            opacity: 0;
+        }
+
+        .number.active {
+            opacity: 1;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="container-nav">
+            <div class="display-menu"></div>
+        </div>
+
+        <div class="sub-bab">
+            <h2>Iced Americano <span>Niskala</span></h2>
+        </div>
+
+        <div class="text-contain">
+            <p>Espresso pekat yang dipadukan dengan air dingin dan es batu, menghadirkan rasa kopi yang clean, bold, dan
+                menyegarkan tanpa banyak distraksi. Niskala dalam Sansekerta bermakna “tak terlihat”, merepresentasikan
+                karakter kopi ini yang sederhana di tampilan, tapi punya kedalaman rasa yang diam-diam nendang
+                <br><br>
+                Minuman buat orang yang capek sama hidup yang terlalu manis.
+                <br><br>
+            <p class="txt">Gimana?, Tertarik?, Buruan Cobain</p>
+            </p>
+        </div>
+
+        <div class="price">
+            <h2>Rp 16.000,00</h2>
+        </div>
+
+        <div class="cart" id="cart">
+            <div class="addcart" id="addcart">
+                <p>Add To Cart</p>
+            </div>
+            <div class="iconmin" id="iconmin"><i data-feather="minus"></i></div>
+            <div class="number" id="number">1</div>
+        </div>
+    </div>
+
+    <!-- icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        feather.replace()
+        const cart = document.getElementById("cart")
+        const addcart = document.getElementById("addcart")
+        const iconmin = document.getElementById("iconmin")
+        const number = document.getElementById("number")
+        addcart.addEventListener("click", () => {
+            number.classList.toggle("active")
+            iconmin.classList.toggle("active")
+            addcart.classList.toggle("active")
+        })
+    </script>
+</body>
+
+</html>
